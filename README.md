@@ -2,7 +2,7 @@
 
 ## Executive Summary
 
-This analysis utilizes a comprehensive Tableau suite to evaluate the health of product lines for a UK-based clothing retailer over the course of 4 years. The project identifies key drivers of profitability, regional dominance, and counter-intuitive seasonal trends and recommends where the business should focus its marketing and inventory dollars. Explore the dashboards  [here](https://public.tableau.com/app/profile/fridah.machani/vizzes)
+This analysis utilizes a comprehensive Tableau suite to evaluate the health of a UK-based clothing retailer over the course of 4 years. The project identifies key drivers of profitability, regional dominance, and seasonal trends and recommends where the business should focus its marketing and inventory dollars. Explore the dashboards  [here](https://public.tableau.com/app/profile/fridah.machani/vizzes)
 
 - Hoodies & Sweatshirts drive the highest sales volume (£1.96M) but weaker margins than the Jackets category. Buckinghamshire generates the most revenue and profits but Lothian is the most efficient market with 56.3% margins, higher than the business average of 52.1%.
 - Frankie Sweatshirt has grown consistently for four consecutive years, suggesting sustained demand despite external market volatility.
